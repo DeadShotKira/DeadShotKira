@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="t d">
+<title id="t">Mutual Fund Universe — 3D portfolio intelligence</title>
+<desc id="d">An orbital investment universe with fund nodes, NAV signals and financial data paths.</desc>
+<defs>
+  <radialGradient id="mfcore"><stop stop-color="#F4D6A0"/><stop offset=".45" stop-color="#D99A55"/><stop offset="1" stop-color="#9B5635"/></radialGradient>
+  <linearGradient id="mfbg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2A2927"/><stop offset="1" stop-color="#171717"/></linearGradient>
+</defs>
+<rect width="720" height="300" fill="url(#mfbg)"/>
+<path d="M0 54H720M0 246H720" stroke="#D9A56E" stroke-opacity=".38"/>
+<text x="28" y="34" fill="#D9A56E" font-family="Courier New, monospace" font-size="13" letter-spacing="2">PROJECT STUDY / 04</text>
+<text x="692" y="34" text-anchor="end" fill="#F4F0E8" opacity=".68" font-family="Courier New, monospace" font-size="12">PORTFOLIO INTELLIGENCE</text>
+<g transform="translate(510 151)" fill="none">
+  <ellipse rx="145" ry="54" stroke="#F4F0E8" stroke-opacity=".5" stroke-width="1.4" transform="rotate(-25)"/>
+  <ellipse rx="118" ry="79" stroke="#D9A56E" stroke-opacity=".65" stroke-width="1.2" transform="rotate(38)"/>
+  <ellipse rx="88" ry="112" stroke="#F4F0E8" stroke-opacity=".28" stroke-width="1" transform="rotate(70)"/>
+  <circle r="43" fill="url(#mfcore)" stroke="#F4D6A0" stroke-width="1.5"/>
+  <circle r="57" stroke="#D9A56E" stroke-opacity=".4" stroke-dasharray="2 7"/>
+  <g fill="#D95D39" stroke="#F4F0E8" stroke-width="1.2"><circle cx="-123" cy="-44" r="9"/><circle cx="107" cy="-69" r="7"/><circle cx="145" cy="30" r="8"/><circle cx="-63" cy="91" r="6"/><circle cx="29" cy="-112" r="7"/></g>
+  <g fill="#B7C96B" stroke="#F4F0E8" stroke-width="1"><circle cx="-79" cy="-81" r="5"/><circle cx="80" cy="73" r="5"/><circle cx="-146" cy="40" r="4"/><circle cx="55" cy="-45" r="4"/></g>
+  <path d="M-123 -44L-48 -17M107 -69L40 -29M145 30L41 11M-63 91L-19 39M29 -112L10 -45" stroke="#D9A56E" stroke-opacity=".7" stroke-dasharray="3 5"/>
+</g>
+<g transform="translate(34 91)">
+  <text x="0" y="0" fill="#F4F0E8" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="800" letter-spacing="-1.8">MUTUAL FUND</text>
+  <text x="0" y="43" fill="#D9A56E" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="800" letter-spacing="-1.8">UNIVERSE</text>
+  <path d="M2 62H320" stroke="#F4F0E8" stroke-opacity=".24"/>
+  <text x="2" y="88" fill="#F4F0E8" opacity=".76" font-family="Courier New, monospace" font-size="11">AURA / 3D PORTFOLIO INTELLIGENCE</text>
+  <text x="2" y="110" fill="#F4F0E8" opacity=".76" font-family="Courier New, monospace" font-size="11">NAV / VALUATION / SIGNALS</text>
+  <text x="2" y="140" fill="#D9A56E" font-family="Courier New, monospace" font-size="10" letter-spacing="1">TEN FUNDS · ONE INTERACTIVE VIEW</text>
+</g>
+<text x="28" y="278" fill="#F4F0E8" opacity=".55" font-family="Courier New, monospace" font-size="10" letter-spacing="1.5">THREE.JS / GOOGLE SHEETS / AMFI DATA</text>
+</svg>
