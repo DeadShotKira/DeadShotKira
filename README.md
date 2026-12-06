@@ -89,7 +89,6 @@ A few things I've been building, contributing to, and exploring.
   </tr>
 </table>
 
-<sub>PROJECT COVERS ARE ORIGINAL EDITORIAL ARTWORK, NOT APPLICATION SCREENSHOTS. SELECT A COVER OR PROJECT TITLE TO OPEN ITS REPOSITORY.</sub>
 
 ---
 
@@ -106,10 +105,6 @@ A few things I've been building, contributing to, and exploring.
 <sub>365 DAYS · 53 WEEKS · ONE CONTINUOUS WORK IN PROGRESS</sub>
 
 </div>
-
-This isn't a stock contribution card. The field is generated from GitHub's contribution calendar and rendered in the same visual language as the rest of this archive. A weekly activity trace sits beneath the calendar, turning the grid into a small signal map.
-
-The contribution field is generated from GitHub's own contribution calendar and committed to this repository once per day by GitHub Actions. It can also be refreshed manually from the repository's Actions tab. The SVG is a static file, so profile visitors do not trigger a workflow; everyone sees the latest committed daily snapshot.
 
 ---
 
