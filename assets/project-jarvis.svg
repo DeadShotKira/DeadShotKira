@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="t d">
+<title id="t">JARVIS — local intelligence</title><desc id="d">Abstract node and signal artwork representing a local AI assistant.</desc>
+<rect width="720" height="300" fill="#20231D"/>
+<path d="M0 52H720M0 248H720" stroke="#B7C96B" stroke-opacity=".3"/>
+<text x="28" y="34" fill="#B7C96B" font-family="Courier New, monospace" font-size="13" letter-spacing="2">PROJECT STUDY / 02</text>
+<text x="692" y="34" text-anchor="end" fill="#F4F0E8" opacity=".65" font-family="Courier New, monospace" font-size="12">LOCAL INTELLIGENCE</text>
+<g transform="translate(450 150)" fill="none" stroke="#B7C96B">
+  <circle r="92" stroke-width="1.5"/><circle r="70" stroke-dasharray="3 7"/><circle r="48" stroke-width="1.5"/>
+  <path d="M-122 0H122M0 -122V122M-86 -86L86 86M86 -86L-86 86" opacity=".6"/>
+  <path d="M-48 0L-24 -24L0 0L24 -24L48 0L24 24L0 0L-24 24Z" stroke-width="2"/>
+  <circle cx="0" cy="-92" r="5" fill="#B7C96B"/><circle cx="92" cy="0" r="5" fill="#B7C96B"/><circle cx="0" cy="92" r="5" fill="#B7C96B"/><circle cx="-92" cy="0" r="5" fill="#B7C96B"/>
+  <circle r="8" fill="#B7C96B"/>
+</g>
+<g transform="translate(48 112)"><text x="0" y="0" fill="#F4F0E8" font-family="Arial, Helvetica, sans-serif" font-size="65" font-weight="900" letter-spacing="-3">JARVIS</text><text x="4" y="35" fill="#B7C96B" font-family="Courier New, monospace" font-size="13" letter-spacing="2">MEMORY / REASONING / ACTION</text><path d="M0 57H280" stroke="#B7C96B" opacity=".6"/><text x="0" y="86" fill="#F4F0E8" opacity=".78" font-family="Courier New, monospace" font-size="12">LOCAL FIRST. BUILT TO BE USEFUL.</text></g>
+<text x="28" y="278" fill="#F4F0E8" opacity=".55" font-family="Courier New, monospace" font-size="11" letter-spacing="1.5">MODEL → MEMORY → TOOLS → AUTOMATION</text>
+</svg>
