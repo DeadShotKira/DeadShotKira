@@ -1,9 +1,12 @@
 name: Refresh contribution field
 
 on:
-  workflow_dispatch:
+  # Runs once every day at 00:23 UTC (05:53 India Standard Time).
+  # GitHub may delay scheduled runs during periods of high Actions load.
   schedule:
-    - cron: "17 5 * * 1"
+    - cron: "23 0 * * *"
+  # Allows you to refresh it immediately from the Actions tab.
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -17,27 +20,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out profile repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7.0.1
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7.1.0
         with:
           python-version: "3.12"
-
-      - name: Verify contribution token is configured
-        env:
-          GH_TOKEN: ${{ secrets.GH_TOKEN }}
-        run: |
-          if [ -z "$GH_TOKEN" ]; then
-            echo "::error::Missing GH_TOKEN. Add it under Settings > Secrets and variables > Actions."
-            exit 1
-          fi
 
       - name: Generate contribution artwork
         env:
           GITHUB_USERNAME: DeadShotKira
-          GH_TOKEN: ${{ secrets.GH_TOKEN }}
-        run: python scripts/generate_contribution_field.py
+          # Uses your personal token when configured; otherwise falls back to
+          # GitHub's built-in token for public contribution data.
+          GH_TOKEN: ${{ secrets.GH_TOKEN || github.token }}
+        run: python -u scripts/generate_contribution_field.py
 
       - name: Commit updated artwork
         run: |
@@ -47,6 +43,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Contribution field is already up to date."
           else
-            git commit -m "chore: refresh contribution field"
+            git commit -m "chore: daily contribution field refresh"
             git push
           fi
