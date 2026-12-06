@@ -73,10 +73,10 @@ A few things I've been building, contributing to, and exploring.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/DeadShotKira?tab=repositories">
+      <a href="https://github.com/Varsha-98948/GalliMart">
         <img src="./assets/project-gallimart.svg" alt="Open the GalliMart project repository" width="100%" />
       </a>
-      <h3><a href="https://github.com/DeadShotKira?tab=repositories">05 / GALLIMART ↗</a></h3>
+      <h3><a href="https://github.com/Varsha-98948/GalliMart">05 / GALLIMART ↗</a></h3>
       <p><strong>LOCAL STORES, CLOSER TO THEIR CUSTOMERS.</strong></p>
       <p>A hyperlocal shopping app connecting nearby stores with customers. Product browsing, ordering, authentication, and inventory made this a practical lesson in getting multiple app workflows to work together.</p>
       <sub>JAVA · ANDROID · FIREBASE · SUPABASE</sub>
