@@ -1,18 +1,35 @@
-<div align="center"><a href="https://github.com/DeadShotKira">
+<div align="center">
+
+<a href="https://github.com/DeadShotKira">
   <img src="./assets/system-files-hero.svg" alt="The System Files — Atharva Ravindra Deshmukh" width="100%" />
-</a><a href="#about">ABOUT</a>  ·  <a href="#work">SELECTED WORK</a>  ·  <a href="#contribution-field">CONTRIBUTION FIELD</a>  ·  <a href="#toolkit">TOOLKIT</a>  ·  <a href="#outside">BEYOND</a>  ·  <a href="#contact">CONTACT</a>
-</div><a id="about"></a>
-FILE 001 — THE PERSON BEHIND THE PROJECTS
+</a>
+
+<a href="#about">ABOUT</a> &nbsp;·&nbsp; <a href="#work">SELECTED WORK</a> &nbsp;·&nbsp; <a href="#contribution-field">CONTRIBUTION FIELD</a> &nbsp;·&nbsp; <a href="#toolkit">TOOLKIT</a> &nbsp;·&nbsp; <a href="#outside">BEYOND</a> &nbsp;·&nbsp; <a href="#contact">CONTACT</a>
+
+</div>
+
+---
+
+<a id="about"></a>
+
+## FILE 001 — THE PERSON BEHIND THE PROJECTS
+
 I like software that has somewhere to go.
 
 An app that solves an actual problem. A system that does something on its own. A project that starts small and becomes considerably less small.
 
-Most of my work sits somewhere between application development, backend systems, and AI. I enjoy taking an idea from “this should be possible” to something people can actually use.
+Most of my work sits somewhere between **application development, backend systems, and AI**. I enjoy taking an idea from *“this should be possible”* to something people can actually use.
 
 <sub>COMPUTER ENGINEERING · PUNE, INDIA</sub>
+
+---
+
 <a id="work"></a>
-FILE 002 — SELECTED WORK
+
+## FILE 002 — SELECTED WORK
+
 A few things I've been building, contributing to, and exploring.
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -71,46 +88,82 @@ A few things I've been building, contributing to, and exploring.
     </td>
   </tr>
 </table>
+
 <sub>PROJECT COVERS ARE ORIGINAL EDITORIAL ARTWORK, NOT APPLICATION SCREENSHOTS. SELECT A COVER OR PROJECT TITLE TO OPEN ITS REPOSITORY.</sub>
+
+---
+
 <a id="contribution-field"></a>
-FILE 003 — THE CONTRIBUTION FIELD
-<div align="center"><a href="https://github.com/DeadShotKira">
+
+## FILE 003 — THE CONTRIBUTION FIELD
+
+<div align="center">
+
+<a href="https://github.com/DeadShotKira">
   <img src="./assets/contribution-field.svg" alt="A year of GitHub contributions visualised as an editorial signal field. Click to open the GitHub profile." width="100%" />
-</a><sub>365 DAYS · 53 WEEKS · ONE CONTINUOUS WORK IN PROGRESS</sub>
+</a>
+
+<sub>365 DAYS · 53 WEEKS · ONE CONTINUOUS WORK IN PROGRESS</sub>
+
 </div>
+
 This isn't a stock contribution card. The field is generated from GitHub's contribution calendar and rendered in the same visual language as the rest of this archive. A weekly activity trace sits beneath the calendar, turning the grid into a small signal map.
 
-The artwork refreshes automatically every Monday through GitHub Actions. To enable the live data, add a repository secret named GH_TOKEN with the read:user scope, then run Actions → Refresh contribution field → Run workflow once. The workflow commits the updated SVG to this repository.
-<a id="toolkit"></a>
-FILE 004 — THE TOOLKIT
-A working collection of languages, frameworks, and platforms I use to build and experiment.
-INDEX	AREA	TECHNOLOGIES
-01	LANGUAGES	Java · Python · C · C++ · JavaScript · HTML · CSS · PHP · SQL
-02	APPLICATIONS	Android · Flutter
-03	BACKEND & DATA	Spring Boot · FastAPI · PostgreSQL
-04	PLATFORMS	Firebase · Supabase · Google Sheets
-05	VISUAL & INTERACTIVE	Three.js · React · TypeScript
-06	EXPERIMENTS	Local AI · NLP · Automation · Chrome extensions
+The contribution field is generated from GitHub's own contribution calendar and committed to this repository once per day by GitHub Actions. It can also be refreshed manually from the repository's Actions tab. The SVG is a static file, so profile visitors do not trigger a workflow; everyone sees the latest committed daily snapshot.
 
+---
+
+<a id="toolkit"></a>
+
+## FILE 004 — THE TOOLKIT
+
+A working collection of languages, frameworks, and platforms I use to build and experiment.
+
+| INDEX | AREA | TECHNOLOGIES |
+|:--:|---|---|
+| 01 | **LANGUAGES** | Java · Python · C · C++ · JavaScript · HTML · CSS · PHP · SQL |
+| 02 | **APPLICATIONS** | Android · Flutter |
+| 03 | **BACKEND & DATA** | Spring Boot · FastAPI · PostgreSQL |
+| 04 | **PLATFORMS** | Firebase · Supabase · Google Sheets |
+| 05 | **VISUAL & INTERACTIVE** | Three.js · React · TypeScript |
+| 06 | **EXPERIMENTS** | Local AI · NLP · Automation · Chrome extensions |
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,html,css&perline=7" alt="Programming language icons" />
   <br />
   <img src="https://skillicons.dev/icons?i=androidstudio,spring,fastapi,flutter,threejs,postgres,firebase,supabase,react,ts&perline=10" alt="Framework and platform icons" />
-</div><a id="outside"></a>
-FILE 005 — BEYOND THE TERMINAL
+</div>
+
+---
+
+<a id="outside"></a>
+
+## FILE 005 — BEYOND THE TERMINAL
+
 Not everything needs a screen.
 
-Badminton. Basketball. Robotics. College clubs. Event management.
+**Badminton. Basketball. Robotics. College clubs. Event management.**
 
 I like being part of teams, organising things, trying unfamiliar areas, and making room for interests that have nothing to do with software.
-<a id="contact"></a>
-<div align="center">FILE 006 — OPEN CHANNEL
-Have an interesting problem, an idea to test, or something worth building?
 
-<a href="https://github.com/DeadShotKira">GITHUB</a>  ·  <a href="mailto:atharvades003@gmail.com">EMAIL</a>
+---
+
+<a id="contact"></a>
+
+<div align="center">
+
+## FILE 006 — OPEN CHANNEL
+
+**Have an interesting problem, an idea to test, or something worth building?**
+
+<a href="https://github.com/DeadShotKira">GITHUB</a> &nbsp;·&nbsp; <a href="mailto:atharvades003@gmail.com">EMAIL</a>
+
+<br />
 
 <a href="mailto:atharvades003@gmail.com">
   <img src="./assets/system-files-footer.svg" alt="Still building — email Atharva" width="100%" />
-</a><sub>END OF FILES / MORE IN DEVELOPMENT</sub>
+</a>
+
+<sub>END OF FILES / MORE IN DEVELOPMENT</sub>
+
 </div>
