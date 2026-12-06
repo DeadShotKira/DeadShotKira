@@ -33,10 +33,10 @@ A few things I've been building, contributing to, and exploring.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/DeadShotKira?tab=repositories">
+      <a href="https://github.com/Vallabh05/final_UrabanEaze">
         <img src="./assets/project-urbaneaze.svg" alt="Open the UrbanEaze repository" width="100%" />
       </a>
-      <h3><a href="https://github.com/DeadShotKira?tab=repositories">01 / URBANeaze ↗</a></h3>
+      <h3><a href="https://github.com/Vallabh05/final_UrabanEaze">01 / URBANEAZE</a></h3>
       <p><strong>ONE SYSTEM. AN ENTIRE RESIDENTIAL COMMUNITY.</strong></p>
       <p>UrbanEaze brings residents, security personnel, and administrators into one Android application. Visitor management, announcements, facility bookings, and payments are organised around the different workflows of the people who use the system.</p>
       <sub>JAVA · ANDROID · FIREBASE · SUPABASE</sub>
@@ -45,7 +45,7 @@ A few things I've been building, contributing to, and exploring.
       <a href="https://github.com/DeadShotKira/JARVIS">
         <img src="./assets/project-jarvis.svg" alt="Open the JARVIS project repository" width="100%" />
       </a>
-      <h3><a href="https://github.com/DeadShotKira/JARVIS">02 / JARVIS ↗</a></h3>
+      <h3><a href="https://github.com/DeadShotKira/JARVIS">02 / JARVIS</a></h3>
       <p><strong>THE ONE THAT REFUSES TO STAY A SMALL PROJECT.</strong></p>
       <p>What started as a desktop voice assistant is growing into an experiment in local AI, persistent memory, system automation, and cross-device usefulness. The goal is to build an assistant that can <strong>remember, reason, and do useful things.</strong></p>
       <sub>PYTHON · OLLAMA · SQLITE · CHROMADB · AUTOMATION</sub>
@@ -56,7 +56,7 @@ A few things I've been building, contributing to, and exploring.
       <a href="https://github.com/Varsha-98948/GreenGrid">
         <img src="./assets/project-greengrid.svg" alt="Open the GreenGrid repository" width="100%" />
       </a>
-      <h3><a href="https://github.com/Varsha-98948/GreenGrid">03 / GREENGRID ↗</a></h3>
+      <h3><a href="https://github.com/Varsha-98948/GreenGrid">03 / GREENGRID</a></h3>
       <p><strong>A DEVELOPER'S JOURNEY, WITH THE SMALL WINS INCLUDED.</strong></p>
       <p>GreenGrid brings coding progress, problem-solving activity, and contributions into one developer dashboard. I developed its <strong>Chrome extension</strong> and made targeted improvements to the existing codebase.</p>
       <sub>CHROME EXTENSION · JAVASCRIPT · SPRING BOOT · GITHUB INTEGRATION</sub>
@@ -65,7 +65,7 @@ A few things I've been building, contributing to, and exploring.
       <a href="https://github.com/DeadShotKira/MUTUAL-FUNDS">
         <img src="./assets/project-mutual-fund-universe.svg" alt="Open the Mutual Fund Universe repository" width="100%" />
       </a>
-      <h3><a href="https://github.com/DeadShotKira/MUTUAL-FUNDS">04 / MUTUAL FUND UNIVERSE ↗</a></h3>
+      <h3><a href="https://github.com/DeadShotKira/MUTUAL-FUNDS">04 / MUTUAL FUND UNIVERSE</a></h3>
       <p><strong>PORTFOLIO DATA, MADE INTERACTIVE.</strong></p>
       <p>AURA turns a mutual-fund portfolio into an interactive 3D investment universe. It brings together fund valuations, colour-coded signals, a buy-on-dip view, and historical NAV analysis, using Google Sheets as its data source.</p>
       <sub>REACT · TYPESCRIPT · THREE.JS · GOOGLE SHEETS · AMFI · NETLIFY</sub>
@@ -76,7 +76,7 @@ A few things I've been building, contributing to, and exploring.
       <a href="https://github.com/Varsha-98948/GalliMart">
         <img src="./assets/project-gallimart.svg" alt="Open the GalliMart project repository" width="100%" />
       </a>
-      <h3><a href="https://github.com/Varsha-98948/GalliMart">05 / GALLIMART ↗</a></h3>
+      <h3><a href="https://github.com/Varsha-98948/GalliMart">05 / GALLIMART</a></h3>
       <p><strong>LOCAL STORES, CLOSER TO THEIR CUSTOMERS.</strong></p>
       <p>A hyperlocal shopping app connecting nearby stores with customers. Product browsing, ordering, authentication, and inventory made this a practical lesson in getting multiple app workflows to work together.</p>
       <sub>JAVA · ANDROID · FIREBASE · SUPABASE</sub>
