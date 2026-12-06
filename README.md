@@ -142,7 +142,7 @@ A working collection of languages, frameworks, and platforms I use to build and 
 
 Not everything needs a screen.
 
-**Badminton. Curiosity. Robotics. College clubs. Event management.**
+**Badminton. Robotics. College clubs. Event management. Gaming.**
 
 I like being part of teams, organising things, trying unfamiliar areas, and making room for interests that have nothing to do with software.
 
